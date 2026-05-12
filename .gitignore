@@ -1,0 +1,25 @@
+# ROS/colcon build outputs
+build/
+install/
+log/
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Editor and OS noise
+*.swp
+*~
+.DS_Store
+.vscode/
+
+# Local data exports and generated reports
+*.csv
+reports/
+
+# Local process notes that are not part of the public release
+AGENT.md
+findings.md
+progress.md
+task_plan.md
+plans/
